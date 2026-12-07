@@ -123,7 +123,7 @@ Serverless Architecture – Functions executed on demand without managing server
 
 Event-Driven Architecture – Components communicate via events......Done
 
-Peer-to-Peer (P2P) Architecture – Nodes act as both clients and servers.
+Peer-to-Peer (P2P) Architecture – Nodes act as both clients and servers......Done
 
 ---------------------------------------------------------
 ---------------------------------------------------------
