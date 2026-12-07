@@ -121,7 +121,7 @@ Microservices Architecture – Independent services communicating via APIs......
 
 Serverless Architecture – Functions executed on demand without managing servers.........Done
 
-Event-Driven Architecture – Components communicate via events.
+Event-Driven Architecture – Components communicate via events......Done
 
 Peer-to-Peer (P2P) Architecture – Nodes act as both clients and servers.
 
